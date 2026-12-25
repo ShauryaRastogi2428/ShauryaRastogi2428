@@ -1,6 +1,6 @@
  
 <div align="center">
-  <img src="./github-banner.png" width="100%" alt="Shaurya Rastogi - AI/ML Engineer"/>
+  <img src="./Shaurya%20Rastogi_%20Neon%20AI%20Developer%20Banner.png" width="100%" alt="Shaurya Rastogi - AI/ML Engineer"/>
 </div>
 
 ### Aspiring AI/ML Engineer | Competitive Programmer | Software Developer
