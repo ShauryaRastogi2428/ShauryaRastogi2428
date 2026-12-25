@@ -54,11 +54,13 @@
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 </p>
 
-### Tools & Technologies
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mongodb,mysql,fastapi,streamlit,docker" />
+### 🛠️ Tools & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,mongodb,mysql,fastapi,docker&perline=7" />
 </p>
+
 
 ---
 
