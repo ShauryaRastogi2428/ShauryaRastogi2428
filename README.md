@@ -1,7 +1,7 @@
  
 <div align="center">
-
-# Hey, I'm Shaurya Rastogi 👋
+  <img src="./github-banner.png" width="100%" alt="Shaurya Rastogi - AI/ML Engineer"/>
+</div>
 
 ### Aspiring AI/ML Engineer | Competitive Programmer | Software Developer
 
