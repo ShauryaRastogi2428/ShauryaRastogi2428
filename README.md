@@ -1,30 +1,35 @@
- 
+
 <div align="center">
+
   <img src="./Shaurya%20Rastogi_%20Neon%20AI%20Developer%20Banner.png" width="100%" alt="Shaurya Rastogi - AI/ML Engineer"/>
-</div>
 
-### Aspiring AI/ML Engineer | Competitive Programmer | Software Developer
+  <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Exploring+LLMs+%26+Generative+AI+%F0%9F%A7%A0;Solving+DSA+Problems+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG" />
+  <h3>Aspiring AI/ML Engineer | Competitive Programmer | Software Developer</h3>
 
-<img src="https://komarev.com/ghpvc/?username=ShauryaRastogi2428&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/ShauryaRastogi2428?label=Followers&style=for-the-badge&color=blue" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Exploring+LLMs+%26+Generative+AI+%F0%9F%A7%A0;Solving+DSA+Problems+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG"/>
 
-<br/>
+  <br/><br/>
 
-<a href="https://github.com/ShauryaRastogi2428">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/shaurya-rastogi-b3962b328/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:shaurya.2428cseaiml2@kiet.edu">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+  <img src="https://komarev.com/ghpvc/?username=ShauryaRastogi2428&label=Profile%20Views&color=blueviolet&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/ShauryaRastogi2428?label=Followers&style=for-the-badge&color=blue"/>
+
+  <br/><br/>
+
+  <a href="https://github.com/ShauryaRastogi2428">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/shaurya-rastogi-b3962b328/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:shaurya.2428cseaiml2@kiet.edu">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 
 </div>
 
 ---
+
 
 ## 🚀 About Me
 
