@@ -1,89 +1,148 @@
+ 
+<div align="center">
+
 # Hey, I'm Shaurya Rastogi 👋
 
-\<h3 align="center">Aspiring AI/ML Engineer | Competitive Programmer | Problem Solver\</h3>
+### Aspiring AI/ML Engineer | Competitive Programmer | Software Developer
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+AI%2C+ML+%26+LLMs;Solving+DSA+Problems;Turning+Ideas+Into+Code](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=23\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+Intelligent+Systems;Exploring+AI%2C+ML+%26+LLMs;Solving+DSA+Problems;Turning+Ideas+Into+Code)" /> \</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+Intelligent+Systems+%F0%9F%A4%96;Exploring+LLMs+%26+Generative+AI+%F0%9F%A7%A0;Solving+DSA+Problems+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG" />
 
-\<p align="center">   \<a href="[https://github.com/ShauryaRastogi2428](https://github.com/ShauryaRastogi2428)">     \<img src="[https://komarev.com/ghpvc/?username=ShauryaRastogi2428&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=ShauryaRastogi2428\&label=Profile%20Views\&color=blueviolet\&style=flat)" />   \</a>   \<img src="[https://img.shields.io/github/followers/ShauryaRastogi2428?label=Followers&style=social](https://img.shields.io/github/followers/ShauryaRastogi2428?label=Followers\&style=social)" /> \</p>
+<img src="https://komarev.com/ghpvc/?username=ShauryaRastogi2428&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/ShauryaRastogi2428?label=Followers&style=for-the-badge&color=blue" />
 
----
+<br/>
 
-### 👨‍💻 About Me
+<a href="https://github.com/ShauryaRastogi2428">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/shaurya-rastogi-b3962b328/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:shaurya.2428cseaiml2@kiet.edu">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-- 🎓 B.Tech CSE (AI & ML) student at **KIET Group of Institutions**, Ghaziabad.
-- 🤖 Interested in Artificial Intelligence, Machine Learning and NLP.
-- 💻 Competitive programmer exploring algorithms and data structures.
-- 🧠 Exploring LLMs, RAG and Generative AI.
-- 🚀 Building practical projects that solve real-world problems.
-- 🎯 Focused on becoming a strong software engineer.
-
----
-
-### 🛠️ Tech Stack
-
-**Programming Languages**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,sql](https://skillicons.dev/icons?i=python,cpp,sql)" />
-\</p>
-
-**AI / ML & Data Science**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=opencv,tensorflow,sklearn](https://skillicons.dev/icons?i=opencv,tensorflow,sklearn)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-\</p>
-
-**Tools & Platforms**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,mysql,sqlite](https://skillicons.dev/icons?i=git,github,vscode,mysql,sqlite)" />   \<img src="[https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" /> \</p>
+</div>
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 About Me
 
-| Project                                 | Description                                                         | Technologies               |
-| --------------------------------------- | ------------------------------------------------------------------- | -------------------------- |
-| 🧠 CareerLens                           | AI-powered Resume Analyzer & Job Matching System *(in development)* | Python, NLP, LLMs, FastAPI |
-| 🛡️ Hinglish Hate Speech Classification | Hate speech detection using Qwen2.5 and LoRA fine-tuning            | Python, NLP, Transformers  |
-| 😊 AI Sentiment Analyzer                | Text sentiment classification using a pretrained transformer        | Python, NLP, Hugging Face  |
-| 📸 Digital Face Attendance System       | Automated face recognition-based attendance management              | Python, OpenCV, SQLite     |
-
----
-
-### 💻 Competitive Programming
-
-\<p>   \<a href="[https://codeforces.com/profile/shaurya_2428](https://codeforces.com/profile/shaurya_2428)">     \<img src="[https://img.shields.io/badge/Codeforces-shaurya__2428-blue?style=for-the-badge&logo=codeforces](https://img.shields.io/badge/Codeforces-shaurya__2428-blue?style=for-the-badge\&logo=codeforces)" />   \</a>   \<a href="[https://cses.fi/user/](https://cses.fi/user/)">     \<img src="[https://img.shields.io/badge/CSES-Problem%20Solving-1f8acb?style=for-the-badge](https://img.shields.io/badge/CSES-Problem%20Solving-1f8acb?style=for-the-badge)" />   \</a> \</p>
-
-- Practicing Data Structures and Algorithms.
-- Interested in problem-solving and algorithmic thinking.
-- Working towards improving competitive programming ratings.
+- 🎓 B.Tech CSE (AI & ML) student at **KIET Group of Institutions**.
+- 🤖 Passionate about Artificial Intelligence, Machine Learning and NLP.
+- 🧠 Exploring LLMs, RAG, Generative AI and Agentic AI.
+- 💻 Practising Data Structures & Algorithms and Competitive Programming.
+- 🛠️ Building projects that solve real-world problems.
+- 🎯 Working towards becoming a strong Software Engineer.
 
 ---
 
-### 📊 GitHub Analytics
+## 💻 Tech Stack
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ShauryaRastogi2428&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=ShauryaRastogi2428\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ShauryaRastogi2428&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ShauryaRastogi2428\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+### Programming Languages
 
-\<p align="center">   \<img width="90%" src="[https://streak-stats.demolab.com?user=ShauryaRastogi2428&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ShauryaRastogi2428\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,sql" />
+</p>
+
+### AI / ML & Data Science
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+</p>
+
+### Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mongodb,mysql,fastapi,streamlit,docker" />
+</p>
 
 ---
 
-### 🐍 Contribution Activity
+## 🏆 Featured Projects
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/ShauryaRastogi2428/ShauryaRastogi2428/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/ShauryaRastogi2428/ShauryaRastogi2428/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake" />
-\</p>
+### 1. CareerLens — AI Resume Analyzer
+- AI-powered resume analysis and job matching system.
+- Exploring NLP, LLMs, embeddings and semantic search.
+- Tech: Python, FastAPI, LLMs, Vector Database.
+
+### 2. Hinglish Hate Speech Classification
+- Research project on Hinglish hate-speech detection.
+- Uses NPRISM dataset and LoRA-adapted Qwen2.5.
+- Focus: NLP, Transformer models and parameter-efficient fine-tuning.
+
+### 3. AI Sentiment Analyzer
+- Sentiment classification using a pretrained DistilBERT model.
+- Tech: Python, Transformers, Streamlit.
+
+### 4. Digital Face Attendance System
+- Face-recognition-based attendance management.
+- Tech: Python, OpenCV, Face Recognition, SQLite.
 
 ---
 
-### 🤝 Let's Connect
+## ⚡ Competitive Programming
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/shaurya-rastogi-b3962b328/](https://www.linkedin.com/in/shaurya-rastogi-b3962b328/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/ShauryaRastogi2428](https://github.com/ShauryaRastogi2428)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://codeforces.com/profile/shaurya_2428](https://codeforces.com/profile/shaurya_2428)">     \<img src="[https://img.shields.io/badge/Codeforces-Profile-orange?style=for-the-badge&logo=codeforces](https://img.shields.io/badge/Codeforces-Profile-orange?style=for-the-badge\&logo=codeforces)" />   \</a> \</p>
+<div align="center">
 
-\<p align="center">   ### 💡 "Consistency beats talent when talent doesn't work consistently." \</p>
+<a href="https://codeforces.com/profile/shaurya_2428">
+<img src="https://img.shields.io/badge/Codeforces-shaurya__2428-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+</a>
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile! Let's build something amazing.
-\</p>
+<a href="https://cses.fi/user/">
+<img src="https://img.shields.io/badge/CSES-Problem%20Solving-00A67E?style=for-the-badge"/>
+</a>
+
+<a href="https://leetcode.com/u/lemon11_/">
+<img src="https://img.shields.io/badge/LeetCode-lemon11__-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ShauryaRastogi2428&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShauryaRastogi2428&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=ShauryaRastogi2428&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Watch My Contributions Get Eaten!
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ShauryaRastogi2428/ShauryaRastogi2428/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+- 📚 Strengthening DSA and problem-solving skills.
+- 🤖 Building practical AI/ML applications.
+- 🧠 Learning LLMs, RAG and Agentic AI.
+- 🚀 Preparing for Software Engineering internships and placements.
+
+---
+
+<div align="center">
+
+### 💬 "Consistency beats intensity. Keep building, keep learning!"
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=120&section=footer" />
+
+</div>
