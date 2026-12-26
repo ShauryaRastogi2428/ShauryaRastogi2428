@@ -99,9 +99,7 @@
 <img src="https://img.shields.io/badge/Codeforces-shaurya__2428-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
 </a>
 
-<a href="https://cses.fi/user/361449">
-  <img src="https://img.shields.io/badge/CSES-View%20My%20Profile-00A67E?style=for-the-badge&logo=codeforces&logoColor=white"/>
-</a>
+
 
 <a href="https://leetcode.com/u/shaurya2428/">
   <img src="https://img.shields.io/badge/LeetCode-shaurya2428-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
