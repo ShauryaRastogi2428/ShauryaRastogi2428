@@ -142,6 +142,9 @@
 - 🧠 Learning LLMs, RAG and Agentic AI.
 - 🚀 Preparing for Software Engineering internships and placements.
 
+## My Portfolio Link
+https://shauryarastogi2428.github.io/
+
 ---
 
 <div align="center">
